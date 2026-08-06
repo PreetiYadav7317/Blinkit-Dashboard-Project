@@ -1,4 +1,4 @@
-# Blinkit-Dashboard-Project
+# Project Overview
 Analyze Blinkit's sales performance, customer satisfaction, and inventory distribution using Power BI dashboards, KPIs, and interactive visualizations.
 
 # KPI’s Requirements
