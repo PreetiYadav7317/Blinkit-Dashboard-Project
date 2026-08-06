@@ -43,12 +43,12 @@ Analyze Blinkit's sales performance, customer satisfaction, and inventory distri
 
 # Repository Structure
 
---- Blinkit-Dashboard-Project/
+___ Blinkit-Dashboard-Project/
 │── BlinkIT Dashboard.pbix
 │── BlinkIT Grocery Data.xlsx
 │── Dashboard.png
 └── README.md
----
+___
 
 
 
