@@ -42,8 +42,8 @@ Analyze Blinkit's sales performance, customer satisfaction, and inventory distri
 ##### - Regular fat products generated more sales than low-fat products.
 
 # Repository Structure
----
-Blinkit-Dashboard-Project/
+
+--- Blinkit-Dashboard-Project/
 │── BlinkIT Dashboard.pbix
 │── BlinkIT Grocery Data.xlsx
 │── Dashboard.png
