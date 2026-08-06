@@ -7,10 +7,10 @@ Analyze Blinkit's sales performance, customer satisfaction, and inventory distri
 #### ![Blinkit Dashboard](Dashboard%20Image.png)
 
 # Tools & Technologies
-##### - Power BI
-##### - Power Query
-##### - DAX
-##### - Microsoft Excel
+#### - Power BI
+#### - Power Query
+#### - DAX
+#### - Microsoft Excel
 
 # KPI’s Requirements
 ### . Total Sales: The overall revenue generated from all items sold.
@@ -38,11 +38,11 @@ Analyze Blinkit's sales performance, customer satisfaction, and inventory distri
    Objective: Provide a comprehensive view of all key metrics (Total Sales, Average Sales, Number      of Items, Average Rating) broken down by different outlet types.
 
 # Key Insights
-##### - Tier 3 outlets generated the highest sales.
-##### - Supermarket Type 1 achieved the highest revenue.
-##### - Medium-sized outlets contributed the largest share of sales.
-##### - Fruits & Vegetables and Snack Foods were top-selling categories.
-##### - Regular fat products generated more sales than low-fat products.
+#### - Tier 3 outlets generated the highest sales.
+#### - Supermarket Type 1 achieved the highest revenue.
+#### - Medium-sized outlets contributed the largest share of sales.
+#### - Fruits & Vegetables and Snack Foods were top-selling categories.
+#### - Regular fat products generated more sales than low-fat products.
 
 # Repository Structure
 ```
