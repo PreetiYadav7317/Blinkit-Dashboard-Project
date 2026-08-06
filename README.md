@@ -1,4 +1,4 @@
-<img width="453" height="70" alt="image" src="https://github.com/user-attachments/assets/226b5e8e-f03b-46aa-b0b3-80736a218582" /><img width="466" height="70" alt="image" src="https://github.com/user-attachments/assets/7aa1adf4-e55a-400b-a9ad-749a2fc968b1" /># Blinkit-Dashboard-Project
+# Blinkit-Dashboard-Project
 Analyze Blinkit's sales performance, customer satisfaction, and inventory distribution using Power BI dashboards, KPIs, and interactive visualizations.
 
 # KPI’s Requirements
