@@ -4,7 +4,7 @@
 Analyze Blinkit's sales performance, customer satisfaction, and inventory distribution using Power BI dashboards, KPIs, and interactive visualizations.
 
 # Dashboard Preview
-### Dashboard Preview: https://github.com/PreetiYadav7317/Blinkit-Dashboard-Project/blob/main/Dashboard%20Image.png
+#### Dashboard Preview: https://github.com/PreetiYadav7317/Blinkit-Dashboard-Project/blob/main/Dashboard%20Image.png
 
 # Tools & Technologies
 ##### - Power BI
